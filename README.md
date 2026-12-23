@@ -12,7 +12,7 @@ Una aplicación web de página única (HTML) que permite practicar para el exame
 
 ## Características
 
-- **681 preguntas** extraídas de la Guía de Estudio oficial publicada por la CNV
+- **735 preguntas** extraídas de la Guía de Estudio oficial v5 (25/06/2026) publicada por la CNV
 - **6 módulos** del programa oficial del examen:
   - Módulo 1 — Marco normativo / Emisoras / OPA / Oferta Pública
   - Módulo 2 — Prevención de Lavado de Activos y Financiamiento del Terrorismo
